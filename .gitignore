@@ -1,0 +1,30 @@
+# 构建产物
+app/
+dist/
+obj/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# 第三方依赖（体积大、各自有许可，需要自行编译）
+third_party/
+
+# 用户素材与缩略图缓存
+wallpapers/*
+!wallpapers/README.md
+thumbs/
+
+# 运行时日志与配置
+debug.log
+*.log
+
+# IDE / 编辑器
+.vs/
+.vscode/
+*.user
+*.suo
+*.swp
+.DS_Store
+Thumbs.db

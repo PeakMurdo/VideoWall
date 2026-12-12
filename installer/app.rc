@@ -1,0 +1,32 @@
+﻿#include <windows.h>
+
+1 ICON "app.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION 2,3,8,5
+PRODUCTVERSION 2,3,8,5
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "VideoWall"
+            VALUE "FileDescription", "VideoWall 动态壁纸"
+            VALUE "FileVersion", "2.3.8.5"
+            VALUE "InternalName", "VideoWall"
+            VALUE "OriginalFilename", "VideoWall.exe"
+            VALUE "ProductName", "VideoWall 动态壁纸"
+            VALUE "ProductVersion", "2.3.8.5"
+            VALUE "LegalCopyright", "VideoWall"
+            VALUE "Comments", "重构内核版：多屏、自动轮换、画面微调、场景暂停"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
+

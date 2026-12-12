@@ -1,0 +1,26 @@
+# 默认按文本处理，换行交给下面的规则
+* text=auto
+
+# 二进制
+*.ico binary
+*.png binary
+*.jpg binary
+*.exe binary
+*.o binary
+
+# Windows 工程：统一 CRLF，避免在 Linux/macOS 上 checkout 后编译脚本出错
+*.h        text eol=crlf
+*.cpp      text eol=crlf
+*.manifest text eol=crlf
+*.iss      text eol=crlf
+*.ps1      text eol=crlf
+*.txt      text eol=crlf
+
+# 文档用 LF，方便网页端预览
+*.md       text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# 带 BOM 的文件（版本资源、许可文本）不要做编码转换
+*.rc       -text
+installer/软件许可与免责声明.txt -text
