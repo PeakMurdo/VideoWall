@@ -1,5 +1,9 @@
 # VideoWall 动态壁纸（Windows）
 
+[![最新版本](https://img.shields.io/github/v/release/PeakMurdo/VideoWall)](https://github.com/PeakMurdo/VideoWall/releases/latest)
+[![许可证](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![平台](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-lightgrey)]()
+
 把本地视频、图片渲染成桌面动态壁纸的小工具：单文件 exe、不联网、不上传、无广告统计。
 纯 Win32 + Direct3D 11 实现，解码优先走系统 Media Foundation，缺解码器时用静态链接的 FFmpeg 兜底。
 
@@ -19,15 +23,19 @@
 - 显卡支持 Direct3D 11（8K、HEVC 硬解需要较新的 GPU）
 - 源码构建：MSYS2 UCRT64（g++ 13+）、Inno Setup 6（仅打安装包时需要）
 
-## 快速开始
+## 下载安装
 
-直接用安装包：
+最新版安装包：[VideoWall_Setup_2.3.8.5.exe](https://github.com/PeakMurdo/VideoWall/releases/download/v2.3.8.5/VideoWall_Setup_2.3.8.5.exe)（8.7 MB，无需管理员权限，装到 `%LOCALAPPDATA%\Programs\VideoWall`）
 
-1. 下载 `VideoWall_Setup_x.y.z.w.exe`
-2. 安装后在界面里点「＋ 添加」选视频，双击列表项即可上壁纸
-3. 素材也可以直接丢进程序目录的 `wallpapers` 文件夹
+所有版本见 [Releases](https://github.com/PeakMurdo/VideoWall/releases/latest)。Windows 可能会对未签名的安装包弹 SmartScreen 提示，点「更多信息 → 仍要运行」即可。
 
-从源码构建：
+装好之后：
+
+1. 打开程序，点「＋ 添加」选择视频，双击列表项上壁纸
+2. 素材也可以直接丢进程序目录的 `wallpapers` 文件夹
+3. 设置里可以调换片时机、全屏暂停、开机自启等
+
+## 从源码构建
 
 ```powershell
 # 准备 FFmpeg 静态库（见 docs\BUILD.md），默认放在 third_party\ffmpeg-build
